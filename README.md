@@ -64,6 +64,8 @@ test_e2e.py        Automated end-to-end test (real server + two clients)
 
 ## Running it
 
+macOS note: AirPlay Receiver uses port 5000. If the server or tests hang, turn it off in System Settings → General → AirDrop & Handoff.
+
 Requires Python 3.9+.
 
 ```bash
