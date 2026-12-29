@@ -1,0 +1,26 @@
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Private keys / secrets — NEVER commit these
+*.pem
+*.key
+*_private*
+*.priv
+id_ed25519*
+id_x25519*
+secrets.*
+.env
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Obsolete pre-crypto quick-start (superseded by README.md)
+basic_client_server_readme.md
